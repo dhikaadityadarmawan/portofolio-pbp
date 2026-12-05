@@ -1,0 +1,1226 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="cyan">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio Dhika Aditya Darmawan - Mahasiswa Teknik Informatika Universitas Muhammadiyah Cirebon. Web Developer, UI Enthusiast, dan IoT Explorer.">
+  <meta name="keywords" content="Dhika Aditya Darmawan, Portfolio, Teknik Informatika, Web Developer, IoT, UMC Cirebon, Frontend, Backend">
+  <meta name="author" content="Dhika Aditya Darmawan">
+  
+  <title>Dhika Aditya Darmawan | Futuristic Portfolio</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+  
+  <!-- Google Fonts: Space Grotesk, Plus Jakarta Sans, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="theme-cyan">
+  <!-- Interactive Background Canvas -->
+  <canvas id="cyber-canvas"></canvas>
+  <div class="cyber-grid-overlay"></div>
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+  <div class="ambient-glow glow-3"></div>
+
+  <!-- Floating Glass & Code Elements -->
+  <div class="floating-container" aria-hidden="true">
+    <div class="floating-shape float-node-1" data-speed="1.2">
+      <span>&lt;/&gt;</span>
+    </div>
+    <div class="floating-shape float-node-2" data-speed="2.0">
+      <span>{ }</span>
+    </div>
+    <div class="floating-shape float-node-3" data-speed="1.5">
+      <span>0101</span>
+    </div>
+    <div class="floating-shape float-node-4" data-speed="0.8">
+      <span>IoT</span>
+    </div>
+    <div class="floating-shape float-node-5" data-speed="1.7">
+      <span>AI</span>
+    </div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar-wrapper" id="navbar">
+    <nav class="navbar container">
+      <a href="#home" class="nav-brand" aria-label="Dhika Dev Homepage">
+        <span class="brand-bracket">&lt;</span>
+        <span class="brand-name">Dhika</span>
+        <span class="brand-accent">.dev</span>
+        <span class="brand-bracket">/&gt;</span>
+        <span class="brand-pulse"></span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav-menu" id="nav-menu">
+        <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+        <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+        <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+        <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
+        <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Action Items: Theme Switcher & CTA -->
+      <div class="nav-actions">
+        <!-- Theme Switcher Dropdown -->
+        <div class="theme-switcher-wrapper">
+          <button class="theme-btn" id="theme-btn" aria-label="Toggle Theme Menu" aria-expanded="false">
+            <span class="theme-color-dot" id="active-theme-dot"></span>
+            <span class="theme-btn-label">Theme</span>
+            <svg class="theme-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          
+          <div class="theme-dropdown" id="theme-dropdown">
+            <div class="theme-dropdown-header">Accent Colors</div>
+            <button class="theme-option active" data-theme="cyan">
+              <span class="theme-swatch cyan"></span>
+              <span class="theme-name">Neon Cyan</span>
+              <span class="theme-check">✓</span>
+            </button>
+            <button class="theme-option" data-theme="green">
+              <span class="theme-swatch green"></span>
+              <span class="theme-name">Matrix Green</span>
+              <span class="theme-check">✓</span>
+            </button>
+            <button class="theme-option" data-theme="purple">
+              <span class="theme-swatch purple"></span>
+              <span class="theme-name">Electric Purple</span>
+              <span class="theme-check">✓</span>
+            </button>
+            <button class="theme-option" data-theme="amber">
+              <span class="theme-swatch amber"></span>
+              <span class="theme-name">Warm Amber</span>
+              <span class="theme-check">✓</span>
+            </button>
+          </div>
+        </div>
+
+        <a href="#contact" class="btn btn-outline nav-cta">Let's Connect</a>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button class="hamburger-btn" id="hamburger-btn" aria-label="Open Navigation Menu" aria-expanded="false">
+          <span class="ham-line ham-1"></span>
+          <span class="ham-line ham-2"></span>
+          <span class="ham-line ham-3"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="home">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <!-- Live Status Badge -->
+          <div class="cyber-badge" data-reveal="fade-down">
+            <span class="status-ping">
+              <span class="ping-circle"></span>
+              <span class="ping-core"></span>
+            </span>
+            <span class="badge-text">Semester 5 Informatika • UMC Cirebon</span>
+          </div>
+
+          <p class="hero-greeting" data-reveal="fade-up">Hi, I'm <span class="text-accent">Dhika 👋</span></p>
+          <h1 class="hero-title" data-reveal="fade-up" data-delay="100">
+            Dhika Aditya Darmawan
+          </h1>
+
+          <!-- Animated Dynamic Roles (Typing Effect) -->
+          <div class="typing-container" data-reveal="fade-up" data-delay="200">
+            <span class="typing-static">I build as a </span>
+            <span class="typing-dynamic" id="typing-text"></span>
+            <span class="typing-cursor">|</span>
+          </div>
+
+          <p class="hero-description" data-reveal="fade-up" data-delay="300">
+            Mahasiswa Teknik Informatika yang berdedikasi membangun aplikasi web modern, menghubungkan perangkat IoT secara real-time, dan mengeksplorasi potensi kecerdasan buatan dalam desain antarmuka yang dinamis dan futuristik.
+          </p>
+
+          <!-- Action Buttons -->
+          <div class="hero-actions" data-reveal="fade-up" data-delay="400">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-glass">
+              <span>Transmit Message</span>
+            </a>
+          </div>
+
+          <!-- Quick Stats / Indicators -->
+          <div class="hero-quick-stats" data-reveal="fade-up" data-delay="500">
+            <div class="stat-pill">
+              <span class="stat-icon">🎓</span>
+              <div>
+                <span class="stat-val">Semester 5</span>
+                <span class="stat-lbl">Univ. Muhammadiyah Cirebon</span>
+              </div>
+            </div>
+            <div class="stat-pill">
+              <span class="stat-icon">⚡</span>
+              <div>
+                <span class="stat-val">Web & IoT</span>
+                <span class="stat-lbl">Primary Focus</span>
+              </div>
+            </div>
+            <div class="stat-pill">
+              <span class="stat-icon">🚀</span>
+              <div>
+                <span class="stat-val">Active Projects</span>
+                <span class="stat-lbl">Open for Collabs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Futuristic Visual / Hologram Card -->
+        <div class="hero-visual" data-reveal="fade-left" data-delay="200">
+          <div class="visual-card-wrapper">
+            <div class="hologram-glow"></div>
+            <div class="cyber-card glass-panel" id="hero-interactive-card">
+              <!-- Terminal Header -->
+              <div class="terminal-bar">
+                <div class="term-dots">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-yellow"></span>
+                  <span class="dot dot-green"></span>
+                </div>
+                <div class="term-title">dhika@terminal:~ /profile.json</div>
+                <div class="term-status">LIVE</div>
+              </div>
+
+              <!-- Terminal Code Body -->
+              <div class="terminal-body">
+                <pre><code><span class="c-key">const</span> <span class="c-var">developer</span> = {
+  <span class="c-prop">name</span>: <span class="c-str">"Dhika Aditya Darmawan"</span>,
+  <span class="c-prop">nickname</span>: <span class="c-str">"Dhika"</span>,
+  <span class="c-prop">major</span>: <span class="c-str">"Teknik Informatika (S1)"</span>,
+  <span class="c-prop">institution</span>: <span class="c-str">"Univ. Muhammadiyah Cirebon"</span>,
+  <span class="c-prop">semester</span>: <span class="c-num">5</span>,
+  <span class="c-prop">passions</span>: [
+    <span class="c-str">"Web Development"</span>,
+    <span class="c-str">"UI/UX Design"</span>,
+    <span class="c-str">"Internet of Things"</span>,
+    <span class="c-str">"Artificial Intelligence"</span>
+  ],
+  <span class="c-prop">status</span>: <span class="c-str">"Ready to create impact ⚡"</span>
+};</code></pre>
+              </div>
+
+              <!-- Interactive Tech Badges Ribbon -->
+              <div class="terminal-footer">
+                <div class="badge-ribbon">
+                  <span class="tech-tag">HTML</span>
+                  <span class="tech-tag">CSS</span>
+                  <span class="tech-tag">JS</span>
+                  <span class="tech-tag">PHP</span>
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">C++</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Orbiting Decorative Badges -->
+            <div class="orbit-badge orbit-top">
+              <span class="orbit-icon">🌐</span>
+              <span>Web Dev</span>
+            </div>
+            <div class="orbit-badge orbit-bottom">
+              <span class="orbit-icon">📡</span>
+              <span>IoT Systems</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FUTURISTIC RUNNING TICKER / MARQUEE -->
+    <div class="marquee-section" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-content">
+          <span>WEB DEVELOPMENT</span> <span class="ticker-dot">✦</span>
+          <span>INTERNET OF THINGS</span> <span class="ticker-dot">✦</span>
+          <span>UI/UX CRAFTSMANSHIP</span> <span class="ticker-dot">✦</span>
+          <span>ARTIFICIAL INTELLIGENCE EXPLORER</span> <span class="ticker-dot">✦</span>
+          <span>TEKNIK INFORMATIKA UMC</span> <span class="ticker-dot">✦</span>
+          <span>CLEAN CODE</span> <span class="ticker-dot">✦</span>
+          <span>RESPONSIVE ARCHITECTURE</span> <span class="ticker-dot">✦</span>
+          <span>REAL-TIME TELEMETRY</span> <span class="ticker-dot">✦</span>
+        </div>
+        <div class="marquee-content" aria-hidden="true">
+          <span>WEB DEVELOPMENT</span> <span class="ticker-dot">✦</span>
+          <span>INTERNET OF THINGS</span> <span class="ticker-dot">✦</span>
+          <span>UI/UX CRAFTSMANSHIP</span> <span class="ticker-dot">✦</span>
+          <span>ARTIFICIAL INTELLIGENCE EXPLORER</span> <span class="ticker-dot">✦</span>
+          <span>TEKNIK INFORMATIKA UMC</span> <span class="ticker-dot">✦</span>
+          <span>CLEAN CODE</span> <span class="ticker-dot">✦</span>
+          <span>RESPONSIVE ARCHITECTURE</span> <span class="ticker-dot">✦</span>
+          <span>REAL-TIME TELEMETRY</span> <span class="ticker-dot">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ABOUT ME SECTION -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <div class="section-subtitle">
+            <span class="section-number">// 01.</span>
+            <span>IDENTITAS &amp; MINAT</span>
+          </div>
+          <h2 class="section-title">About <span class="text-accent">Me</span></h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left Column: Narrative Card -->
+          <div class="about-narrative glass-panel" data-reveal="fade-right">
+            <div class="terminal-bar">
+              <div class="term-dots">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <div class="term-title">system_info.sh</div>
+            </div>
+            
+            <div class="narrative-body">
+              <div class="bio-quote">
+                <p class="lead-text">
+                  "Mahasiswa Teknik Informatika semester 5 di Universitas Muhammadiyah Cirebon yang memiliki ketertarikan mendalam pada pengembangan web modern (Web Development), desain antarmuka pengguna (UI), serta kecerdasan buatan (AI). Senang membangun solusi digital yang fungsional, interaktif, dan ramah pengguna."
+                </p>
+              </div>
+
+              <p class="secondary-text">
+                Bagi saya, pemrograman bukan hanya sekadar merangkai baris kode, melainkan seni merancang pengalaman yang intuitif dan bermakna. Menggabungkan arsitektur web yang kokoh dengan integrasi perangkat keras IoT serta estetika visual modern adalah panggilan dan antusiasme utama saya.
+              </p>
+
+              <!-- Quick Facts Matrix -->
+              <div class="facts-matrix">
+                <div class="fact-item">
+                  <span class="fact-label">Pendidikan</span>
+                  <span class="fact-value">S1 Teknik Informatika</span>
+                </div>
+                <div class="fact-item">
+                  <span class="fact-label">Kampus</span>
+                  <span class="fact-value">Univ. Muhammadiyah Cirebon</span>
+                </div>
+                <div class="fact-item">
+                  <span class="fact-label">Semester Saat Ini</span>
+                  <span class="fact-value">Semester 5 (Aktif)</span>
+                </div>
+                <div class="fact-item">
+                  <span class="fact-label">Lokasi</span>
+                  <span class="fact-value">Cirebon, Jawa Barat, ID</span>
+                </div>
+              </div>
+
+              <div class="narrative-actions">
+                <a href="#contact" class="btn btn-primary btn-sm">
+                  <span>Hubungi Saya</span>
+                </a>
+                <a href="#skills" class="btn btn-outline btn-sm">
+                  <span>Lihat Tech Stack</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: 4 Pillars of Competencies -->
+          <div class="about-pillars" data-reveal="fade-left">
+            <div class="pillar-card glass-panel" data-tilt>
+              <div class="pillar-icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </div>
+              <div class="pillar-content">
+                <h3 class="pillar-title">Web Development</h3>
+                <p class="pillar-desc">Mengembangkan aplikasi web responsif dan dinamis berbasis PHP, JavaScript, serta arsitektur backend yang terstruktur rapi dan terpusat.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card glass-panel" data-tilt>
+              <div class="pillar-icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                  <path d="M2 12h20"></path>
+                </svg>
+              </div>
+              <div class="pillar-content">
+                <h3 class="pillar-title">Internet of Things (IoT)</h3>
+                <p class="pillar-desc">Menghubungkan mikrokontroler (C++) dengan platform web cloud untuk visualisasi telemetri sensor suhu dan kelembapan real-time.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card glass-panel" data-tilt>
+              <div class="pillar-icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                  <polyline points="2 17 12 22 22 17"></polyline>
+                  <polyline points="2 12 12 17 22 12"></polyline>
+                </svg>
+              </div>
+              <div class="pillar-content">
+                <h3 class="pillar-title">UI &amp; Visual Design</h3>
+                <p class="pillar-desc">Menghadirkan antarmuka pengguna interaktif bergaya dark mode modern, glassmorphism, dan transisi mulus yang memanjakan mata.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card glass-panel" data-tilt>
+              <div class="pillar-icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2a4 4 0 0 0-4 4v1H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2V6a4 4 0 0 0-4-4z"></path>
+                  <circle cx="9" cy="13" r="1"></circle>
+                  <circle cx="15" cy="13" r="1"></circle>
+                  <line x1="10" y1="17" x2="14" y2="17"></line>
+                </svg>
+              </div>
+              <div class="pillar-content">
+                <h3 class="pillar-title">AI &amp; Smart Systems</h3>
+                <p class="pillar-desc">Mengeksplorasi integrasi Python dan model kecerdasan buatan untuk otomatisasi dan pengembangan solusi perangkat cerdas masa depan.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <div class="section-subtitle">
+            <span class="section-number">// 02.</span>
+            <span>KEAHLIAN TEKNOLOGI</span>
+          </div>
+          <h2 class="section-title">Technical <span class="text-accent">Skills</span></h2>
+          <p class="section-desc">Bahasa pemrograman dan teknologi yang aktif saya gunakan dalam membangun solusi digital inovatif.</p>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill 1: HTML -->
+          <div class="skill-card glass-panel" data-skill="html" data-reveal="fade-up" data-delay="100" data-tilt>
+            <div class="skill-header">
+              <div class="skill-icon-wrap html-color">
+                <!-- HTML5 SVG -->
+                <svg viewBox="0 0 24 24" class="skill-svg" fill="currentColor">
+                  <path d="M1.5 0h21l-1.9 21.2L12 24l-8.6-2.8L1.5 0zm17.3 4.2H5.2l.4 4.5h11.9l-.4 4.5-5.1 1.4-5.1-1.4-.2-2.3H4.5l.5 4.5L12 17.5l7-2 .9-9.5.3-1.8z"/>
+                </svg>
+              </div>
+              <span class="skill-tag">Structure &amp; SEO</span>
+            </div>
+            <div class="skill-info">
+              <h3 class="skill-name">HTML5</h3>
+              <p class="skill-desc">Struktur semantik standar industri, optimasi SEO ramah mesin pencari, aksesibilitas modern, dan integrasi elemen multimedia terkini.</p>
+            </div>
+            <div class="skill-meter">
+              <div class="meter-info">
+                <span>Proficiency Level</span>
+                <span class="meter-val">Advanced</span>
+              </div>
+              <div class="meter-bar">
+                <div class="meter-fill" style="--percent: 92%;"></div>
+              </div>
+            </div>
+            <div class="skill-glow-bg"></div>
+          </div>
+
+          <!-- Skill 2: CSS -->
+          <div class="skill-card glass-panel" data-skill="css" data-reveal="fade-up" data-delay="150" data-tilt>
+            <div class="skill-header">
+              <div class="skill-icon-wrap css-color">
+                <!-- CSS3 SVG -->
+                <svg viewBox="0 0 24 24" class="skill-svg" fill="currentColor">
+                  <path d="M1.5 0h21l-1.9 21.2L12 24l-8.6-2.8L1.5 0zm16.7 4.2H5.8l.4 4.5h9.7l-.4 4.5-3.5 1-3.5-1-.2-2.3H6.1l.4 4.5L12 17.5l5.5-1.5.8-8.5.2-1.8z"/>
+                </svg>
+              </div>
+              <span class="skill-tag">Styling &amp; Animation</span>
+            </div>
+            <div class="skill-info">
+              <h3 class="skill-name">CSS3</h3>
+              <p class="skill-desc">Desain responsif tingkat tinggi (Flexbox &amp; Grid), estetika glassmorphism, animasi keyframes dinamis, dan CSS Variables fleksibel.</p>
+            </div>
+            <div class="skill-meter">
+              <div class="meter-info">
+                <span>Proficiency Level</span>
+                <span class="meter-val">Advanced</span>
+              </div>
+              <div class="meter-bar">
+                <div class="meter-fill" style="--percent: 90%;"></div>
+              </div>
+            </div>
+            <div class="skill-glow-bg"></div>
+          </div>
+
+          <!-- Skill 3: JavaScript -->
+          <div class="skill-card glass-panel" data-skill="js" data-reveal="fade-up" data-delay="200" data-tilt>
+            <div class="skill-header">
+              <div class="skill-icon-wrap js-color">
+                <!-- JS SVG -->
+                <svg viewBox="0 0 24 24" class="skill-svg" fill="currentColor">
+                  <path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.621-1.554-1.288 0-.437.368-.782 1.058-.782.805 0 1.403.299 1.84.828l1.495-1.011c-.69-.989-1.725-1.541-3.335-1.541-2.162 0-3.381 1.288-3.381 2.898 0 1.84 1.495 2.507 2.875 3.059.828.345 1.633.667 1.633 1.403 0 .575-.529.92-1.288.92-1.081 0-1.748-.529-2.254-1.242l-1.564 1.058c.782 1.288 2.047 1.909 3.818 1.909 2.507 0 3.69-1.426 3.69-3.238v-.199zM12.069 11.77h-2.14v7.083c0 1.495-.736 1.955-1.932 1.955-.529 0-.966-.092-1.288-.23v-1.725c.23.092.483.138.782.138.483 0 .759-.207.759-.851v-6.37H6.11V9.999h5.959v1.771z"/>
+                </svg>
+              </div>
+              <span class="skill-tag">Interactivity &amp; Logic</span>
+            </div>
+            <div class="skill-info">
+              <h3 class="skill-name">JavaScript (ES6+)</h3>
+              <p class="skill-desc">Manipulasi DOM interaktif, pemrograman asinkron (Fetch API, Async/Await), arsitektur modular, dan integrasi antarmuka dinamis.</p>
+            </div>
+            <div class="skill-meter">
+              <div class="meter-info">
+                <span>Proficiency Level</span>
+                <span class="meter-val">Competent</span>
+              </div>
+              <div class="meter-bar">
+                <div class="meter-fill" style="--percent: 85%;"></div>
+              </div>
+            </div>
+            <div class="skill-glow-bg"></div>
+          </div>
+
+          <!-- Skill 4: PHP -->
+          <div class="skill-card glass-panel" data-skill="php" data-reveal="fade-up" data-delay="250" data-tilt>
+            <div class="skill-header">
+              <div class="skill-icon-wrap php-color">
+                <!-- PHP SVG -->
+                <svg viewBox="0 0 24 24" class="skill-svg" fill="currentColor">
+                  <path d="M12.247 9.077h2.246c1.196 0 1.947.587 1.947 1.488 0 1.298-1.282 2.375-3.058 2.375h-1.606l.471-3.863zm-4.354 0h2.246c1.197 0 1.948.587 1.948 1.488 0 1.298-1.283 2.375-3.058 2.375H7.422l.471-3.863zM12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm-4.28 12.339H6.108l.898-7.355h3.693c2.409 0 4.137 1.472 4.137 3.327 0 2.292-2.152 4.028-4.708 4.028h-1.89l-.518 4.241v-.001zm6.98 0h-1.611l.897-7.355h3.693c2.41 0 4.138 1.472 4.138 3.327 0 2.292-2.152 4.028-4.708 4.028h-1.891l-.519 4.241z"/>
+                </svg>
+              </div>
+              <span class="skill-tag">Backend &amp; Database</span>
+            </div>
+            <div class="skill-info">
+              <h3 class="skill-name">PHP</h3>
+              <p class="skill-desc">Pengembangan backend berbasis server, autentikasi multi-role aman, integrasi basis data MySQL terpusat, dan RESTful API handling.</p>
+            </div>
+            <div class="skill-meter">
+              <div class="meter-info">
+                <span>Proficiency Level</span>
+                <span class="meter-val">Competent</span>
+              </div>
+              <div class="meter-bar">
+                <div class="meter-fill" style="--percent: 82%;"></div>
+              </div>
+            </div>
+            <div class="skill-glow-bg"></div>
+          </div>
+
+          <!-- Skill 5: Python -->
+          <div class="skill-card glass-panel" data-skill="python" data-reveal="fade-up" data-delay="300" data-tilt>
+            <div class="skill-header">
+              <div class="skill-icon-wrap python-color">
+                <!-- Python SVG -->
+                <svg viewBox="0 0 24 24" class="skill-svg" fill="currentColor">
+                  <path d="M11.914 0C5.82 0 6.2 2.656 6.2 2.656l.008 2.75h5.813v.825H3.92S0 5.76 0 11.898c0 6.136 3.42 5.922 3.42 5.922h2.04v-2.871s-.11-3.42 3.364-3.42h5.772s3.253.053 3.253-3.146V2.656S18.232 0 11.914 0zm-3.328 1.83a1.042 1.042 0 1 1 0 2.083 1.042 1.042 0 0 1 0-2.084zM12.086 24c6.094 0 5.714-2.656 5.714-2.656l-.008-2.75h-5.813v-.825h8.101s3.92.471 3.92-5.667c0-6.136-3.42-5.922-3.42-5.922h-2.04v2.871s.11 3.42-3.364 3.42H9.404s-3.253-.053-3.253 3.146v5.723S5.768 24 12.086 24zm3.328-1.83a1.042 1.042 0 1 1 0-2.083 1.042 1.042 0 0 1 0 2.084z"/>
+                </svg>
+              </div>
+              <span class="skill-tag">Scripting &amp; AI</span>
+            </div>
+            <div class="skill-info">
+              <h3 class="skill-name">Python</h3>
+              <p class="skill-desc">Otomatisasi skrip data, pengolahan telemetri sensor backend, eksplorasi kecerdasan buatan (AI/ML), dan prototipe komputasi cerdas.</p>
+            </div>
+            <div class="skill-meter">
+              <div class="meter-info">
+                <span>Proficiency Level</span>
+                <span class="meter-val">Intermediate</span>
+              </div>
+              <div class="meter-bar">
+                <div class="meter-fill" style="--percent: 78%;"></div>
+              </div>
+            </div>
+            <div class="skill-glow-bg"></div>
+          </div>
+
+          <!-- Skill 6: C++ -->
+          <div class="skill-card glass-panel" data-skill="cpp" data-reveal="fade-up" data-delay="350" data-tilt>
+            <div class="skill-header">
+              <div class="skill-icon-wrap cpp-color">
+                <!-- C++ SVG -->
+                <svg viewBox="0 0 24 24" class="skill-svg" fill="currentColor">
+                  <path d="M22.395 10.748h-1.606V9.142h-1.071v1.606h-1.607v1.072h1.607v1.606h1.071v-1.606h1.606v-1.072zm-5.358 0h-1.606V9.142H14.36v1.606h-1.607v1.072h1.607v1.606h1.071v-1.606h1.606v-1.072zM11.69 4.397l-6.842 3.95v7.902l6.842 3.95 6.842-3.95V14.5l-1.071-.618v1.75l-5.771 3.332-5.77-3.332V8.964l5.77-3.332 5.771 3.332v1.75l1.071-.618V8.347l-6.842-3.95z"/>
+                </svg>
+              </div>
+              <span class="skill-tag">Embedded &amp; IoT</span>
+            </div>
+            <div class="skill-info">
+              <h3 class="skill-name">C++</h3>
+              <p class="skill-desc">Pemrograman firmware mikrokontroler (ESP32/Arduino), pembacaan sensor presisi rendah-daya, protokol komunikasi IoT (HTTP/MQTT), dan efisiensi memori.</p>
+            </div>
+            <div class="skill-meter">
+              <div class="meter-info">
+                <span>Proficiency Level</span>
+                <span class="meter-val">Intermediate</span>
+              </div>
+              <div class="meter-bar">
+                <div class="meter-fill" style="--percent: 75%;"></div>
+              </div>
+            </div>
+            <div class="skill-glow-bg"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION (INTERACTIVE SLIDER / CAROUSEL) -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <div class="section-subtitle">
+            <span class="section-number">// 03.</span>
+            <span>PORTFOLIO KARYA</span>
+          </div>
+          <h2 class="section-title">Featured <span class="text-accent">Projects</span></h2>
+          <p class="section-desc">Karya inovasi terapan dalam rekayasa perangkat lunak dan sistem Internet of Things.</p>
+          <div class="section-divider"></div>
+        </div>
+
+        <!-- Carousel Container -->
+        <div class="carousel-wrapper" data-reveal="fade-up">
+          <!-- Carousel Navigation Controls -->
+          <div class="carousel-nav-bar">
+            <div class="carousel-counter">
+              <span class="current-slide" id="current-slide-num">01</span>
+              <span class="counter-divider">/</span>
+              <span class="total-slides" id="total-slide-num">02</span>
+            </div>
+            <div class="carousel-controls">
+              <button class="carousel-btn prev-btn" id="prev-project-btn" aria-label="Previous Project">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+              </button>
+              <button class="carousel-btn next-btn" id="next-project-btn" aria-label="Next Project">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Slides Track Viewport -->
+          <div class="carousel-viewport" id="carousel-viewport">
+            <div class="carousel-track" id="carousel-track">
+              
+              <!-- SLIDE 1: Web Pengumpulan Tugas -->
+              <div class="project-slide active" data-project="tugas">
+                <div class="project-card glass-panel">
+                  <div class="project-media">
+                    <div class="mockup-screen task-mockup">
+                      <!-- Futuristic App UI Simulation -->
+                      <div class="screen-header">
+                        <div class="screen-dots">
+                          <span></span><span></span><span></span>
+                        </div>
+                        <span class="screen-url">https://edu-submit.internal/dashboard</span>
+                      </div>
+                      <div class="screen-body">
+                        <div class="mock-sidebar">
+                          <div class="mock-line-logo"></div>
+                          <div class="mock-nav-item active"></div>
+                          <div class="mock-nav-item"></div>
+                          <div class="mock-nav-item"></div>
+                        </div>
+                        <div class="mock-main">
+                          <div class="mock-banner">
+                            <span class="badge-mock">Web Pengumpulan Tugas</span>
+                            <span class="sub-mock">Platform Sentralisasi Mahasiswa &amp; Dosen</span>
+                          </div>
+                          <div class="mock-cards-row">
+                            <div class="mock-stat-box">
+                              <span class="m-val">18</span>
+                              <span class="m-lbl">Tugas Aktif</span>
+                            </div>
+                            <div class="mock-stat-box green-tint">
+                              <span class="m-val">100%</span>
+                              <span class="m-lbl">Uploaded</span>
+                            </div>
+                            <div class="mock-stat-box cyan-tint">
+                              <span class="m-val">A+</span>
+                              <span class="m-lbl">Nilai Rata-rata</span>
+                            </div>
+                          </div>
+                          <div class="mock-table">
+                            <div class="mock-t-head"></div>
+                            <div class="mock-t-row"></div>
+                            <div class="mock-t-row"></div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="project-overlay">
+                      <button class="btn btn-primary btn-sm view-detail-trigger" data-project="tugas">
+                        <span>Lihat Detail Lengkap</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                          <line x1="7" y1="17" x2="17" y2="7"></line>
+                          <polyline points="7 7 17 7 17 17"></polyline>
+                        </svg>
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="project-info">
+                    <div class="project-category-tag">
+                      <span class="tag-dot"></span>
+                      <span>Web Application &amp; Academic Management</span>
+                    </div>
+
+                    <h3 class="project-title">Web Pengumpulan Tugas</h3>
+                    
+                    <p class="project-excerpt">
+                      Aplikasi berbasis web untuk mempermudah mahasiswa dan dosen dalam mengelola, mengunggah, serta memantau status pengumpulan tugas kuliah secara terpusat.
+                    </p>
+
+                    <div class="project-highlights">
+                      <div class="highlight-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                          <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        <span>Multi-Role Access (Mahasiswa &amp; Dosen)</span>
+                      </div>
+                      <div class="highlight-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                          <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        <span>Tracking Status Pengumpulan &amp; Deadline Real-time</span>
+                      </div>
+                      <div class="highlight-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                          <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        <span>Manajemen File Terpusat &amp; Validasi Ekstensi</span>
+                      </div>
+                    </div>
+
+                    <div class="project-tech-stack">
+                      <span class="tech-pill">HTML</span>
+                      <span class="tech-pill">CSS</span>
+                      <span class="tech-pill">JavaScript</span>
+                      <span class="tech-pill">PHP</span>
+                    </div>
+
+                    <div class="project-card-footer">
+                      <button class="btn btn-primary btn-sm view-detail-trigger" data-project="tugas">
+                        <span>Buka Detail Proyek</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                          <polyline points="15 3 21 3 21 9"></polyline>
+                          <line x1="10" y1="14" x2="21" y2="3"></line>
+                        </svg>
+                      </button>
+                      <button class="btn btn-glass btn-sm preview-demo-btn" data-demo="tugas">
+                        <span>Simulasi Demo</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SLIDE 2: Sistem Monitoring Suhu & Kelembapan IoT -->
+              <div class="project-slide" data-project="iot">
+                <div class="project-card glass-panel">
+                  <div class="project-media">
+                    <div class="mockup-screen iot-mockup">
+                      <!-- Futuristic IoT Dashboard UI Simulation -->
+                      <div class="screen-header">
+                        <div class="screen-dots">
+                          <span></span><span></span><span></span>
+                        </div>
+                        <span class="screen-url">https://iot-telemetry.hub/node-01</span>
+                      </div>
+                      <div class="screen-body">
+                        <div class="mock-telemetry-header">
+                          <span class="telemetry-badge">● SENSOR ONLINE (ESP32)</span>
+                          <span class="telemetry-clock">UPDATE: 1.2s</span>
+                        </div>
+                        <div class="mock-gauges-row">
+                          <div class="mock-gauge-card temp-gauge">
+                            <span class="g-icon">🌡️</span>
+                            <span class="g-val">24.5 °C</span>
+                            <span class="g-label">Suhu Ruangan</span>
+                            <div class="g-bar"><div class="g-fill" style="width: 62%;"></div></div>
+                          </div>
+                          <div class="mock-gauge-card hum-gauge">
+                            <span class="g-icon">💧</span>
+                            <span class="g-val">68 %</span>
+                            <span class="g-label">Kelembapan Udara</span>
+                            <div class="g-bar"><div class="g-fill" style="width: 68%;"></div></div>
+                          </div>
+                        </div>
+                        <!-- Mini SVG Trend Chart -->
+                        <div class="mock-chart-container">
+                          <div class="chart-label">Real-time Telemetry Stream</div>
+                          <svg class="mini-chart-svg" viewBox="0 0 300 60" preserveAspectRatio="none">
+                            <path d="M0,45 Q30,20 60,35 T120,25 T180,40 T240,15 T300,28" fill="none" stroke="currentColor" stroke-width="2.5" class="chart-line-accent"/>
+                            <path d="M0,45 Q30,20 60,35 T120,25 T180,40 T240,15 T300,28 L300,60 L0,60 Z" fill="currentColor" opacity="0.12" class="chart-area-accent"/>
+                          </svg>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="project-overlay">
+                      <button class="btn btn-primary btn-sm view-detail-trigger" data-project="iot">
+                        <span>Lihat Detail Lengkap</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                          <line x1="7" y1="17" x2="17" y2="7"></line>
+                          <polyline points="7 7 17 7 17 17"></polyline>
+                        </svg>
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="project-info">
+                    <div class="project-category-tag">
+                      <span class="tag-dot"></span>
+                      <span>Internet of Things (IoT) &amp; Live Telemetry</span>
+                    </div>
+
+                    <h3 class="project-title">Sistem Monitoring Suhu &amp; Kelembapan Ruang IoT</h3>
+                    
+                    <p class="project-excerpt">
+                      Platform web real-time yang terintegrasi dengan perangkat sensor IoT untuk memantau kondisi suhu dan kelembapan ruangan secara langsung melalui dasbor interaktif.
+                    </p>
+
+                    <div class="project-highlights">
+                      <div class="highlight-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                          <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        <span>Integrasi Sensor Lingkungan DHT via Firmware C++</span>
+                      </div>
+                      <div class="highlight-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                          <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        <span>Visualisasi Dasbor Interaktif &amp; Grafik Riwayat Tren</span>
+                      </div>
+                      <div class="highlight-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                          <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        <span>Sistem Notifikasi Ambang Batas Otomatis (Threshold Alert)</span>
+                      </div>
+                    </div>
+
+                    <div class="project-tech-stack">
+                      <span class="tech-pill">C++</span>
+                      <span class="tech-pill">PHP / Python</span>
+                      <span class="tech-pill">HTML</span>
+                      <span class="tech-pill">CSS</span>
+                      <span class="tech-pill">JavaScript</span>
+                    </div>
+
+                    <div class="project-card-footer">
+                      <button class="btn btn-primary btn-sm view-detail-trigger" data-project="iot">
+                        <span>Buka Detail Proyek</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                          <polyline points="15 3 21 3 21 9"></polyline>
+                          <line x1="10" y1="14" x2="21" y2="3"></line>
+                        </svg>
+                      </button>
+                      <button class="btn btn-glass btn-sm preview-demo-btn" data-demo="iot">
+                        <span>Simulasi Demo</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Carousel Indicators Dots -->
+          <div class="carousel-dots" id="carousel-dots">
+            <button class="dot-btn active" data-index="0" aria-label="Slide 1: Web Pengumpulan Tugas"></button>
+            <button class="dot-btn" data-index="1" aria-label="Slide 2: Sistem Monitoring IoT"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & EDUCATION SECTION -->
+    <section class="section experience-section" id="experience">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <div class="section-subtitle">
+            <span class="section-number">// 04.</span>
+            <span>REKAM JEJAK &amp; AKADEMIK</span>
+          </div>
+          <h2 class="section-title">Experience &amp; <span class="text-accent">Education</span></h2>
+          <p class="section-desc">Perjalanan akademik dan dedikasi pengembangan keahlian di bidang teknologi informasi.</p>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="timeline-container">
+          <div class="timeline-line"></div>
+
+          <!-- Node 1: Current Education S1 -->
+          <div class="timeline-item right" data-reveal="fade-left">
+            <div class="timeline-node">
+              <span class="node-core"></span>
+              <span class="node-ring"></span>
+            </div>
+            <div class="timeline-card glass-panel" data-tilt>
+              <div class="timeline-date">2024 - Sekarang (Aktif)</div>
+              <div class="timeline-badge-tag">Pendidikan Utama</div>
+              <h3 class="timeline-title">S1 Teknik Informatika — Universitas Muhammadiyah Cirebon</h3>
+              <div class="timeline-subtitle">Status: Mahasiswa Aktif Semester 5</div>
+              <p class="timeline-desc">
+                Mendalami fondasi keilmuan ilmu komputer mencakup Rekayasa Perangkat Lunak, Struktur Data &amp; Algoritma, Basis Data Terdistribusi, Pemrograman Berorientasi Objek, dan Jaringan Komputer. Membangun pola pikir analitis dan komputasional yang tangguh.
+              </p>
+              <div class="timeline-tags">
+                <span>Teknik Informatika</span>
+                <span>Semester 5</span>
+                <span>Software Engineering</span>
+                <span>Database Systems</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Node 2: Proyek Web Pengumpulan Tugas -->
+          <div class="timeline-item left" data-reveal="fade-right">
+            <div class="timeline-node">
+              <span class="node-core"></span>
+              <span class="node-ring"></span>
+            </div>
+            <div class="timeline-card glass-panel" data-tilt>
+              <div class="timeline-date">2024</div>
+              <div class="timeline-badge-tag">Proyek Akademik</div>
+              <h3 class="timeline-title">Pengembangan Web Pengumpulan Tugas</h3>
+              <div class="timeline-subtitle">Fokus: Full-Stack Web Development</div>
+              <p class="timeline-desc">
+                Mengidentifikasi kendala pengumpulan tugas yang tersebar dan merancang solusi aplikasi web mandiri berbasis PHP dan JavaScript. Mengimplementasikan autentikasi berlapis untuk peran dosen dan mahasiswa, filter unggah berkas, dan sistem pemantauan tenggat waktu.
+              </p>
+              <div class="timeline-tags">
+                <span>PHP</span>
+                <span>JavaScript</span>
+                <span>MySQL</span>
+                <span>UI Architecture</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Node 3: Sistem Monitoring IoT -->
+          <div class="timeline-item right" data-reveal="fade-left">
+            <div class="timeline-node">
+              <span class="node-core"></span>
+              <span class="node-ring"></span>
+            </div>
+            <div class="timeline-card glass-panel" data-tilt>
+              <div class="timeline-date">2024 - 2025</div>
+              <div class="timeline-badge-tag">Riset &amp; Hardware Integration</div>
+              <h3 class="timeline-title">Sistem Monitoring Suhu &amp; Kelembapan IoT</h3>
+              <div class="timeline-subtitle">Fokus: Embedded Systems &amp; Real-time Telemetry</div>
+              <p class="timeline-desc">
+                Mengintegrasikan mikrokontroler (C++) dengan modul sensor lingkungan untuk membaca data fisik secara akurat, kemudian mentransmisikannya ke server web (PHP/Python) agar dapat dipantau dan dianalisis secara visual melalui dasbor interaktif real-time.
+              </p>
+              <div class="timeline-tags">
+                <span>C++ Firmware</span>
+                <span>ESP32 / Arduino</span>
+                <span>Telemetry Dashboard</span>
+                <span>Python/PHP API</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Node 4: Continuous Learning & AI -->
+          <div class="timeline-item left" data-reveal="fade-right">
+            <div class="timeline-node">
+              <span class="node-core"></span>
+              <span class="node-ring"></span>
+            </div>
+            <div class="timeline-card glass-panel" data-tilt>
+              <div class="timeline-date">Eksplorasi Berkelanjutan</div>
+              <div class="timeline-badge-tag">Masa Depan &amp; Inovasi</div>
+              <h3 class="timeline-title">Eksplorasi AI &amp; Modern Frameworks</h3>
+              <div class="timeline-subtitle">Fokus: Web Cerdas &amp; Solusi Terintegrasi</div>
+              <p class="timeline-desc">
+                Secara aktif mempelajari penerapan kecerdasan buatan (AI) untuk meningkatkan interaktivitas web modern serta memperdalam kemampuan pemecahan masalah algoritma kompleks dalam persiapan karir profesional di industri teknologi.
+              </p>
+              <div class="timeline-tags">
+                <span>Artificial Intelligence</span>
+                <span>Machine Learning Basics</span>
+                <span>Next-Gen UI</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <div class="section-subtitle">
+            <span class="section-number">// 05.</span>
+            <span>HUBUNGI SAYA</span>
+          </div>
+          <h2 class="section-title">Get In <span class="text-accent">Touch</span></h2>
+          <p class="section-desc">Mari berdiskusi tentang proyek web, kolaborasi IoT, atau peluang eksplorasi teknologi bersama.</p>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left Column: Direct Info Cards -->
+          <div class="contact-channels" data-reveal="fade-right">
+            <div class="channel-card glass-panel">
+              <div class="channel-icon-box">
+                <!-- Mail Icon -->
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div class="channel-info">
+                <span class="channel-label">Official Email</span>
+                <a href="mailto:dhikaditya104@gmail.com" class="channel-value email-link">dhikaditya104@gmail.com</a>
+              </div>
+              <button class="copy-btn" id="copy-email-btn" title="Copy Email to Clipboard" aria-label="Salin Email">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span class="copy-tooltip">Tersalin!</span>
+              </button>
+            </div>
+
+            <div class="channel-card glass-panel">
+              <div class="channel-icon-box">
+                <!-- Instagram Icon -->
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </div>
+              <div class="channel-info">
+                <span class="channel-label">Instagram</span>
+                <a href="https://instagram.com/dka.ditya" target="_blank" rel="noopener noreferrer" class="channel-value ig-link">
+                  @dka.ditya
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- University Identity Card -->
+            <div class="channel-card glass-panel university-card">
+              <div class="channel-icon-box">
+                <!-- Graduation Cap Icon -->
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <div class="channel-info">
+                <span class="channel-label">Almamater Kampus</span>
+                <span class="channel-value">Universitas Muhammadiyah Cirebon</span>
+                <span class="channel-sub">Fakultas Teknik • Teknik Informatika</span>
+              </div>
+            </div>
+
+            <!-- Availability Box -->
+            <div class="availability-card glass-panel">
+              <div class="avail-indicator">
+                <span class="avail-ping"></span>
+                <span class="avail-text">Status: Terbuka untuk Kolaborasi</span>
+              </div>
+              <p class="avail-note">
+                Tertarik bekerja sama dalam proyek pengembangan web, implementasi sistem IoT, atau studi kelompok riset teknologi? Kirimkan pesan langsung melalui formulir di samping.
+              </p>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Futuristic Form -->
+          <div class="contact-form-wrapper glass-panel" data-reveal="fade-left">
+            <div class="form-header">
+              <div class="term-dots">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="form-title">transmit_message.exe</span>
+            </div>
+
+            <form class="cyber-form" id="contact-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name" class="cyber-label">
+                    <span>Nama Lengkap</span> <span class="req">*</span>
+                  </label>
+                  <div class="input-wrap">
+                    <input type="text" id="contact-name" name="name" class="cyber-input" placeholder="Masukkan nama Anda..." required>
+                    <span class="input-glow"></span>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email" class="cyber-label">
+                    <span>Email Anda</span> <span class="req">*</span>
+                  </label>
+                  <div class="input-wrap">
+                    <input type="email" id="contact-email" name="email" class="cyber-input" placeholder="nama@domain.com" required>
+                    <span class="input-glow"></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject" class="cyber-label">
+                  <span>Subjek Pesan</span> <span class="req">*</span>
+                </label>
+                <div class="input-wrap">
+                  <input type="text" id="contact-subject" name="subject" class="cyber-input" placeholder="Misal: Diskusi Proyek Web / Kolaborasi IoT" required>
+                  <span class="input-glow"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message" class="cyber-label">
+                  <span>Pesan Transmisi</span> <span class="req">*</span>
+                </label>
+                <div class="input-wrap">
+                  <textarea id="contact-message" name="message" class="cyber-textarea" rows="5" placeholder="Tuliskan pesan Anda secara detail di sini..." required></textarea>
+                  <span class="input-glow"></span>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block submit-btn" id="submit-btn">
+                <span class="btn-text">Kirim Pesan Sekarang</span>
+                <span class="btn-spinner"></span>
+                <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+
+              <div class="form-feedback" id="form-feedback" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer-wrapper">
+    <div class="container footer-content">
+      <div class="footer-top">
+        <a href="#home" class="nav-brand" aria-label="Dhika Dev">
+          <span class="brand-bracket">&lt;</span>
+          <span class="brand-name">Dhika</span>
+          <span class="brand-accent">.dev</span>
+          <span class="brand-bracket">/&gt;</span>
+        </a>
+        <p class="footer-tagline">
+          Portofolio Pribadi Mahasiswa Teknik Informatika — Dirancang dengan semangat estetika futuristik dan rekayasa web modern.
+        </p>
+      </div>
+
+      <div class="footer-links-grid">
+        <div class="footer-col">
+          <span class="col-title">Navigasi Utama</span>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#skills">Tech Skills</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <span class="col-title">Karya &amp; Jalur</span>
+          <ul>
+            <li><a href="#projects">Proyek Terpilih</a></li>
+            <li><a href="#experience">Pengalaman &amp; Edukasi</a></li>
+            <li><a href="#contact">Kirim Pesan</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <span class="col-title">Hubungi Langsung</span>
+          <ul>
+            <li><a href="mailto:dhikaditya104@gmail.com">dhikaditya104@gmail.com</a></li>
+            <li><a href="https://instagram.com/dka.ditya" target="_blank" rel="noopener noreferrer">@dka.ditya</a></li>
+            <li><span class="univ-foot">Univ. Muhammadiyah Cirebon</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copy-text">
+          &copy; 2026 <span class="highlight-author">Dhika Aditya Darmawan</span>. All rights reserved.
+        </p>
+        <div class="footer-meta">
+          <span>Teknik Informatika (S1) Semester 5</span>
+          <span class="dot-sep">•</span>
+          <span>Crafted with HTML, CSS &amp; JavaScript</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING SCROLL TO TOP BUTTON -->
+  <button class="scroll-top-btn" id="scroll-top-btn" aria-label="Scroll back to top">
+    <svg class="progress-ring" width="46" height="46">
+      <circle class="progress-ring-circle" stroke="var(--primary)" stroke-width="3" fill="transparent" r="20" cx="23" cy="23"/>
+    </svg>
+    <svg class="arrow-up" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- PROJECT DETAIL MODAL -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-dialog glass-panel">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span class="modal-tag" id="modal-tag">KATEGORI PROYEK</span>
+          <h3 class="modal-title" id="modal-title">Judul Proyek</h3>
+        </div>
+        <button class="modal-close-btn" id="modal-close-btn" aria-label="Tutup Detail Proyek">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body" id="modal-body-content">
+        <!-- Content injected dynamically via main.js -->
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn btn-glass btn-sm" id="modal-dismiss-btn">Tutup</button>
+        <a href="#contact" class="btn btn-primary btn-sm" id="modal-contact-link">Diskusi Proyek Serupa</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <!-- Main JavaScript File -->
+  <script src="js/main.js"></script>
+</body>
+</html>
